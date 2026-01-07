@@ -1,0 +1,35 @@
+{
+  "general":{
+    "package":"it-tools-docker",
+    "name":"It-Tools",
+    "version":"2024.10.22",
+    "depends":[
+      "docker-ce(>=20.10.17.r1)"
+    ],
+    "developer":"CorentinTh",
+    "maintainer":"Mr4Mike4",
+    "email":"",
+    "website":"https://github.com/CorentinTh/it-tools",
+    "architecture":"x86-64",
+    "firmware":"3.5.0"
+  },
+  "adm-desktop":{
+    "app":{
+      "port":48380,
+      "protocol":"http",
+      "type":"custom",
+      "url":"/" 
+    },
+    "privilege":{
+      "accessible":"users", 
+      "customizable":true 
+    }
+  },
+  "register":{
+    "boot-priority":{
+      "start-order":85,
+      "stop-order":40
+    },
+    "port":[48380]
+  }
+}
